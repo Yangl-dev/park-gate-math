@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US National Park Fee Calculator for Foreign Visitors: $100 Fee or $250 Pass | Park Gate Math</title>
+<meta name="description" content="Work out what a non-US resident pays to enter Yosemite, Grand Canyon, Yellowstone and eight more US national parks: entrance fee, the $100 nonresident fee, or the $250 annual pass. Every number links to its official source.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://github.com https://*.githubusercontent.com; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0f5c4a">
+<link rel="canonical" href="https://yangl-dev.github.io/park-gate-math/">
+<link rel="alternate" hreflang="en" href="https://yangl-dev.github.io/park-gate-math/">
+<link rel="alternate" hreflang="zh-Hans" href="https://yangl-dev.github.io/park-gate-math/zh/">
+<link rel="alternate" hreflang="x-default" href="https://yangl-dev.github.io/park-gate-math/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Park Gate Math">
+<meta property="og:title" content="US National Park Fee Calculator for Foreign Visitors: $100 Fee or $250 Pass">
+<meta property="og:description" content="Work out what a non-US resident pays to enter Yosemite, Grand Canyon, Yellowstone and eight more US national parks: entrance fee, the $100 nonresident fee, or the $250 annual pass. Every number links to its official source.">
+<meta property="og:url" content="https://yangl-dev.github.io/park-gate-math/">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="index.html">Park Gate Math<span>unofficial fee calculator</span></a>
+<nav class="nav" aria-label="Main">
+<a href="index.html" aria-current="page">Calculator</a>
+<a href="fee-table.html">Fee table</a>
+<a href="index.html#questions">Questions</a>
+<a href="about.html">About</a>
+<a class="lang" href="zh/index.html" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+</nav>
+</div></header>
+<div class="unofficial"><div class="wrap">Not an official site. No connection with the National Park Service. Rules can change. The entrance station decides.</div></div>
+<main id="main"><div class="wrap">
+<h1>What will US national parks cost you as an international visitor?</h1>
+<p class="lead">Eleven US national parks charge every non-US resident aged 16 or older $100 on top of the entrance fee. A $250 annual pass can cover both. Fill in your trip to see which costs less. Every number links to the official page it comes from.</p>
+<div id="pfc-app" data-links="{&quot;tour&quot;:&quot;bus-tour-nonresident-fee.html&quot;,&quot;free&quot;:&quot;free-entrance-days-foreign-visitors.html&quot;,&quot;ids&quot;:&quot;proof-of-us-residency.html&quot;,&quot;table&quot;:&quot;fee-table.html&quot;,&quot;tourfees&quot;:&quot;fee-table.html#tour-fees&quot;,&quot;pass&quot;:&quot;annual-pass-two-parks.html&quot;,&quot;friend&quot;:&quot;us-resident-pass-foreign-passengers.html&quot;}" data-site-label="Park Gate Math · yangl-dev.github.io/park-gate-math">
+<noscript><p class="errors">The calculator needs JavaScript. The fee table works without it. <a href="fee-table.html">Fee table</a></p></noscript>
+<h2 class="form-title">Your trip</h2>
+<form id="pfc-form" class="calc" novalidate>
+<fieldset><legend><span class="num">1</span>Who is coming</legend>
+<div class="people">
+<div class="field"><label for="f-nonres">Non-US residents aged 16 or older</label><div class="stepper"><button type="button" class="step" data-step="-1" data-for="f-nonres" aria-label="One fewer">−</button><input id="f-nonres" name="nonres" type="number" inputmode="numeric" min="0" max="99" step="1" value="2"><button type="button" class="step" data-step="1" data-for="f-nonres" aria-label="One more">+</button></div><p class="hint">Each pays $100 at each park, on top of the entrance fee.</p></div>
+<div class="field"><label for="f-res">US residents aged 16 or older</label><div class="stepper"><button type="button" class="step" data-step="-1" data-for="f-res" aria-label="One fewer">−</button><input id="f-res" name="res" type="number" inputmode="numeric" min="0" max="99" step="1" value="0"><button type="button" class="step" data-step="1" data-for="f-res" aria-label="One more">+</button></div><p class="hint">They pay the entrance fee only. Who counts is shown by documents. <a href="proof-of-us-residency.html">Which documents count</a></p></div>
+<div class="field"><label for="f-kids">Children aged 15 or younger</label><div class="stepper"><button type="button" class="step" data-step="-1" data-for="f-kids" aria-label="One fewer">−</button><input id="f-kids" name="kids" type="number" inputmode="numeric" min="0" max="99" step="1" value="0"><button type="button" class="step" data-step="1" data-for="f-kids" aria-label="One more">+</button></div><p class="hint">No entrance fee and no nonresident fee.</p></div>
+</div></fieldset>
+<fieldset><legend><span class="num">2</span>Which parks</legend>
+<div class="chips">
+<label class="chip"><input type="checkbox" name="parks" value="acad"><span>Acadia</span></label>
+<label class="chip"><input type="checkbox" name="parks" value="brca"><span>Bryce Canyon</span></label>
+<label class="chip"><input type="checkbox" name="parks" value="ever"><span>Everglades</span></label>
+<label class="chip"><input type="checkbox" name="parks" value="glac"><span>Glacier</span></label>
+<label class="chip"><input type="checkbox" name="parks" value="grca"><span>Grand Canyon</span></label>
+<label class="chip"><input type="checkbox" name="parks" value="grte"><span>Grand Teton</span></label>
+<label class="chip"><input type="checkbox" name="parks" value="romo"><span>Rocky Mountain</span></label>
+<label class="chip"><input type="checkbox" name="parks" value="seki"><span>Sequoia &amp; Kings Canyon</span></label>
+<label class="chip"><input type="checkbox" name="parks" value="yell"><span>Yellowstone</span></label>
+<label class="chip"><input type="checkbox" name="parks" value="yose"><span>Yosemite</span></label>
+<label class="chip"><input type="checkbox" name="parks" value="zion"><span>Zion</span></label>
+</div>
+<p class="hint">These eleven parks charge the nonresident fee. Each park counts once.</p>
+<div class="sub" id="pfc-romo" hidden><span class="sub-label" id="pfc-romo-label">Rocky Mountain entrance pass</span><div class="pills" role="radiogroup" aria-labelledby="pfc-romo-label"><label class="pill"><input type="radio" name="romoDays" value="7" checked><span>7 days</span></label><label class="pill"><input type="radio" name="romoDays" value="1"><span>1 day</span></label></div></div>
+</fieldset>
+<fieldset><legend><span class="num">3</span>How you enter</legend>
+<div class="opts">
+<label class="opt"><input type="radio" name="mode" value="vehicle" checked><span class="opt-body"><span class="opt-t">Private car, RV or van</span><span class="opt-d">One fee per vehicle covers everyone inside. Up to 15 seats.</span></span></label>
+<label class="opt"><input type="radio" name="mode" value="motorcycle"><span class="opt-body"><span class="opt-t">Motorcycle</span><span class="opt-d">One motorcycle pass admits up to two motorcycles.</span></span></label>
+<label class="opt"><input type="radio" name="mode" value="person"><span class="opt-body"><span class="opt-t">On foot or by bicycle</span><span class="opt-d">One fee for each person aged 16 or older.</span></span></label>
+<label class="opt"><input type="radio" name="mode" value="tour"><span class="opt-body"><span class="opt-t">Road-based commercial tour</span><span class="opt-d">A coach or bus tour sold by a tour company. The company pays the entrance fee by vehicle size.</span></span></label>
+<label class="opt"><input type="radio" name="mode" value="guided"><span class="opt-body"><span class="opt-t">Other guided activity</span><span class="opt-d">A guided hike, bike trip or similar. Fees are per person, and an annual pass may not be accepted. A tour in a small vehicle may belong here: ask your operator.</span></span></label>
+</div>
+<div class="sub" id="pfc-veh"><label class="sub-label" for="f-vehicles" id="pfc-veh-label" data-vehicle="Number of vehicles" data-motorcycle="Number of motorcycles">Number of vehicles</label><div class="stepper"><button type="button" class="step" data-step="-1" data-for="f-vehicles" aria-label="One fewer">−</button><input id="f-vehicles" name="vehicles" type="number" inputmode="numeric" min="0" max="50" step="1" value="1"><button type="button" class="step" data-step="1" data-for="f-vehicles" aria-label="One more">+</button></div></div>
+</fieldset>
+<fieldset><legend><span class="num">4</span>When</legend>
+<div class="field"><label for="f-date">Date you enter the first park</label><input id="f-date" name="date" type="date" min="2026-12-23" max="2029-12-31"><p class="hint">Glacier costs less from November 1 to April 30. With two or more parks it is counted at the regular price, because this date is for the first park. The national FAQ on tours sets a new rule from January 1, 2027.</p></div>
+</fieldset>
+<fieldset><legend><span class="num">5</span>Annual passes already in your party</legend>
+<div class="opts">
+<label class="opt"><input type="radio" name="heldPass" value="none" checked><span class="opt-body"><span class="opt-t">None</span></span></label>
+<label class="opt"><input type="radio" name="heldPass" value="resident"><span class="opt-body"><span class="opt-t">A US resident travelling with us holds the $80 Resident Annual Pass, and it will not have expired on the days we visit</span></span></label>
+<label class="opt"><input type="radio" name="heldPass" value="nonresident"><span class="opt-body"><span class="opt-t">One of us holds the $250 Non-Resident Annual Pass, and it will not have expired on the days we visit</span></span></label>
+</div></fieldset>
+<div class="go"><button type="submit" class="btn primary" id="pfc-submit">Calculate</button></div>
+<div id="pfc-errors" class="errors" role="alert" tabindex="-1" hidden></div>
+</form>
+<section id="pfc-result" class="result" aria-live="polite" tabindex="-1" hidden></section>
+</div>
+
+<section id="questions">
+<h2>Questions that need a longer answer</h2>
+<ul class="qa">
+<li><a href="bus-tour-nonresident-fee.html">Do I still pay the $100 nonresident fee if I visit a park on a bus tour?</a></li>
+<li><a href="annual-pass-two-parks.html">Two parks as a foreign visitor: is the $250 annual pass cheaper than paying at each gate?</a></li>
+<li><a href="us-resident-pass-foreign-passengers.html">My American friend has an $80 annual pass. Do I still pay the $100 fee in the same car?</a></li>
+<li><a href="free-entrance-days-foreign-visitors.html">Are free entrance days free for foreign visitors in 2027?</a></li>
+<li><a href="proof-of-us-residency.html">Which IDs count as proof of US residency at park entrances?</a></li>
+</ul>
+</section>
+<section>
+<h2>The numbers behind the calculator</h2>
+<ul class="note-list">
+<li><strong>$100</strong> for each non-US resident aged 16 or older, at each of eleven parks, on top of the entrance fee. <span class="cite">Source: <a href="https://www.nps.gov/aboutus/nonresident-fees.htm" rel="noopener">National Park Service: nonresident fees FAQ</a> (page updated December 8, 2026; checked December 23, 2026)</span></li>
+<li><strong>$35</strong> per private vehicle, <strong>$30</strong> per motorcycle pass, <strong>$20</strong> per person on foot or by bicycle, at each park. Glacier in winter and Rocky Mountain's 1-day pass cost less. <a href="fee-table.html">See the table for all eleven parks</a>.</li>
+<li><strong>$250</strong> for the Non-Resident Annual Pass, which covers one private vehicle, or two motorcycles, or the pass holder and three more adults. <span class="cite">Source: <a href="https://www.nps.gov/aboutus/nonresident-fees.htm" rel="noopener">National Park Service: nonresident fees FAQ</a> (page updated December 8, 2026; checked December 23, 2026)</span></li>
+<li><strong>Nothing</strong> for children aged 15 or younger. <span class="cite">Source: <a href="https://www.nps.gov/aboutus/commercial-tours-and-nonresident-fees.htm" rel="noopener">National Park Service: commercial tours and nonresident fees FAQ</a> (page updated December 8, 2026; checked December 23, 2026)</span></li>
+<li>Where official pages disagree, the calculator counts the reading that costs you more and shows the other one beside it. <a href="about.html#disagree">The places where they disagree</a>.</li>
+</ul>
+<p>The calculation runs in your browser. Nothing you type is sent anywhere. No cookies, no ads, no account. <a href="about.html">About this site, its sources and its limits</a>.</p>
+</section>
+</div></main>
+<footer class="site-foot"><div class="wrap">
+<p>Prices checked against official pages on December 23, 2026. Every number links to its source.</p>
+<p>Park Gate Math is an independent project. It is not connected with the National Park Service, the Department of the Interior, Recreation.gov or the USGS Store.</p>
+<p><a href="about.html">About, sources and privacy</a> · <a href="fee-table.html">Fee table</a> · <a href="zh/index.html" lang="zh-Hans" hreflang="zh-Hans">中文</a></p>
+</div></footer>
+<script src="config.js"></script>
+<script src="assets/count.js"></script>
+<script src="data/fees.js"></script>
+<script src="assets/strings.js"></script>
+<script src="assets/calc.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美国国家公园外国游客费用计算器：交 100 美元非居民费，还是买 250 美元年票 | Park Gate Math</title>
+<meta name="description" content="非美国居民去优胜美地、大峡谷、黄石等 11 个美国国家公园要付多少：门票、每人 100 美元的非居民费，还是 250 美元的年票。填人数、公园和日期就能算，每个数字都带官方出处。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://github.com https://*.githubusercontent.com; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0f5c4a">
+<link rel="canonical" href="https://yangl-dev.github.io/park-gate-math/zh/">
+<link rel="alternate" hreflang="en" href="https://yangl-dev.github.io/park-gate-math/">
+<link rel="alternate" hreflang="zh-Hans" href="https://yangl-dev.github.io/park-gate-math/zh/">
+<link rel="alternate" hreflang="x-default" href="https://yangl-dev.github.io/park-gate-math/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Park Gate Math">
+<meta property="og:title" content="美国国家公园外国游客费用计算器：交 100 美元非居民费，还是买 250 美元年票">
+<meta property="og:description" content="非美国居民去优胜美地、大峡谷、黄石等 11 个美国国家公园要付多少：门票、每人 100 美元的非居民费，还是 250 美元的年票。填人数、公园和日期就能算，每个数字都带官方出处。">
+<meta property="og:url" content="https://yangl-dev.github.io/park-gate-math/zh/">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="index.html">Park Gate Math<span>非官方费用计算器</span></a>
+<nav class="nav" aria-label="主导航">
+<a href="index.html" aria-current="page">计算器</a>
+<a href="fee-table.html">收费表</a>
+<a href="index.html#questions">常见问题</a>
+<a href="about.html">关于</a>
+<a class="lang" href="../index.html" lang="en" hreflang="en">English</a>
+</nav>
+</div></header>
+<div class="unofficial"><div class="wrap">这不是官方网站，和美国国家公园管理局没有关系。规则可能变，以门口为准。</div></div>
+<main id="main"><div class="wrap">
+<h1>外国游客去美国国家公园，进园要交多少钱</h1>
+<p class="lead">有 11 个美国国家公园，对 16 岁以上的非美国居民在门票之外每人加收 100 美元。一张 250 美元的年票可以把两样都管了。填上你的行程，看哪种更省。每个数字都能点到它出自的官方页。</p>
+<div id="pfc-app" data-links="{&quot;tour&quot;:&quot;bus-tour-nonresident-fee.html&quot;,&quot;free&quot;:&quot;free-entrance-days-foreign-visitors.html&quot;,&quot;ids&quot;:&quot;proof-of-us-residency.html&quot;,&quot;table&quot;:&quot;fee-table.html&quot;,&quot;tourfees&quot;:&quot;fee-table.html#tour-fees&quot;,&quot;pass&quot;:&quot;annual-pass-two-parks.html&quot;,&quot;friend&quot;:&quot;us-resident-pass-foreign-passengers.html&quot;}" data-site-label="Park Gate Math · yangl-dev.github.io/park-gate-math">
+<noscript><p class="errors">计算器需要打开 JavaScript。收费表不需要。 <a href="fee-table.html">收费表</a></p></noscript>
+<h2 class="form-title">填你的行程</h2>
+<form id="pfc-form" class="calc" novalidate>
+<fieldset><legend><span class="num">1</span>几个人</legend>
+<div class="people">
+<div class="field"><label for="f-nonres">16 岁以上的非美国居民</label><div class="stepper"><button type="button" class="step" data-step="-1" data-for="f-nonres" aria-label="减一">−</button><input id="f-nonres" name="nonres" type="number" inputmode="numeric" min="0" max="99" step="1" value="2"><button type="button" class="step" data-step="1" data-for="f-nonres" aria-label="加一">+</button></div><p class="hint">每人每个园在门票之外另交 100 美元。</p></div>
+<div class="field"><label for="f-res">16 岁以上的美国居民</label><div class="stepper"><button type="button" class="step" data-step="-1" data-for="f-res" aria-label="减一">−</button><input id="f-res" name="res" type="number" inputmode="numeric" min="0" max="99" step="1" value="0"><button type="button" class="step" data-step="1" data-for="f-res" aria-label="加一">+</button></div><p class="hint">只付门票。谁算居民，看证件。 <a href="proof-of-us-residency.html">哪些证件算数</a></p></div>
+<div class="field"><label for="f-kids">15 岁以下的孩子</label><div class="stepper"><button type="button" class="step" data-step="-1" data-for="f-kids" aria-label="减一">−</button><input id="f-kids" name="kids" type="number" inputmode="numeric" min="0" max="99" step="1" value="0"><button type="button" class="step" data-step="1" data-for="f-kids" aria-label="加一">+</button></div><p class="hint">不收门票，也不收非居民费。</p></div>
+</div></fieldset>
+<fieldset><legend><span class="num">2</span>去哪几个园</legend>
+<div class="chips">
+<label class="chip"><input type="checkbox" name="parks" value="acad"><span>阿卡迪亚 <small lang="en">Acadia</small></span></label>
+<label class="chip"><input type="checkbox" name="parks" value="brca"><span>布莱斯峡谷 <small lang="en">Bryce Canyon</small></span></label>
+<label class="chip"><input type="checkbox" name="parks" value="ever"><span>大沼泽地 <small lang="en">Everglades</small></span></label>
+<label class="chip"><input type="checkbox" name="parks" value="glac"><span>冰川 <small lang="en">Glacier</small></span></label>
+<label class="chip"><input type="checkbox" name="parks" value="grca"><span>大峡谷 <small lang="en">Grand Canyon</small></span></label>
+<label class="chip"><input type="checkbox" name="parks" value="grte"><span>大提顿 <small lang="en">Grand Teton</small></span></label>
+<label class="chip"><input type="checkbox" name="parks" value="romo"><span>落基山 <small lang="en">Rocky Mountain</small></span></label>
+<label class="chip"><input type="checkbox" name="parks" value="seki"><span>红杉和国王峡谷 <small lang="en">Sequoia &amp; Kings Canyon</small></span></label>
+<label class="chip"><input type="checkbox" name="parks" value="yell"><span>黄石 <small lang="en">Yellowstone</small></span></label>
+<label class="chip"><input type="checkbox" name="parks" value="yose"><span>优胜美地 <small lang="en">Yosemite</small></span></label>
+<label class="chip"><input type="checkbox" name="parks" value="zion"><span>锡安 <small lang="en">Zion</small></span></label>
+</div>
+<p class="hint">收非居民费的就是这 11 个园。每个园算进一次。</p>
+<div class="sub" id="pfc-romo" hidden><span class="sub-label" id="pfc-romo-label">落基山的门票</span><div class="pills" role="radiogroup" aria-labelledby="pfc-romo-label"><label class="pill"><input type="radio" name="romoDays" value="7" checked><span>7 天票</span></label><label class="pill"><input type="radio" name="romoDays" value="1"><span>1 天票</span></label></div></div>
+</fieldset>
+<fieldset><legend><span class="num">3</span>怎么进园</legend>
+<div class="opts">
+<label class="opt"><input type="radio" name="mode" value="vehicle" checked><span class="opt-body"><span class="opt-t">自己开车（轿车、房车、面包车）</span><span class="opt-d">按车收费，一辆车一份钱，车里的人都算在内。限 15 座以内。</span></span></label>
+<label class="opt"><input type="radio" name="mode" value="motorcycle"><span class="opt-body"><span class="opt-t">骑摩托</span><span class="opt-d">一张摩托票最多管两辆摩托。</span></span></label>
+<label class="opt"><input type="radio" name="mode" value="person"><span class="opt-body"><span class="opt-t">步行或骑自行车</span><span class="opt-d">按人收费，16 岁以上每人一份。</span></span></label>
+<label class="opt"><input type="radio" name="mode" value="tour"><span class="opt-body"><span class="opt-t">跟公路商业团</span><span class="opt-d">旅行社卖的大巴团。门票由旅行社按车型交。</span></span></label>
+<label class="opt"><input type="radio" name="mode" value="guided"><span class="opt-body"><span class="opt-t">别的带队活动</span><span class="opt-d">向导带的徒步、骑行之类，按人收费，年票门口不一定认。坐小车的团可能算这一类，请问旅行社。</span></span></label>
+</div>
+<div class="sub" id="pfc-veh"><label class="sub-label" for="f-vehicles" id="pfc-veh-label" data-vehicle="几辆车" data-motorcycle="几辆摩托">几辆车</label><div class="stepper"><button type="button" class="step" data-step="-1" data-for="f-vehicles" aria-label="减一">−</button><input id="f-vehicles" name="vehicles" type="number" inputmode="numeric" min="0" max="50" step="1" value="1"><button type="button" class="step" data-step="1" data-for="f-vehicles" aria-label="加一">+</button></div></div>
+</fieldset>
+<fieldset><legend><span class="num">4</span>哪天去</legend>
+<div class="field"><label for="f-date">进第一个园的日期</label><input id="f-date" name="date" type="date" min="2026-12-23" max="2029-12-31"><p class="hint">冰川在 11 月 1 日到 4 月 30 日便宜一些；去两个园以上时，冰川一律按平常价算，因为这里填的是进第一个园的日期。全国的跟团问答写，2027 年 1 月 1 日起有新规定。</p></div>
+</fieldset>
+<fieldset><legend><span class="num">5</span>同行的人手里有没有年票</legend>
+<div class="opts">
+<label class="opt"><input type="radio" name="heldPass" value="none" checked><span class="opt-body"><span class="opt-t">没有</span></span></label>
+<label class="opt"><input type="radio" name="heldPass" value="resident"><span class="opt-body"><span class="opt-t">同行的美国居民有一张 80 美元的居民年票，到出行那天还没过期</span></span></label>
+<label class="opt"><input type="radio" name="heldPass" value="nonresident"><span class="opt-body"><span class="opt-t">我们当中有人已经有 250 美元的非居民年票，到出行那天还没过期</span></span></label>
+</div></fieldset>
+<div class="go"><button type="submit" class="btn primary" id="pfc-submit">算一下</button></div>
+<div id="pfc-errors" class="errors" role="alert" tabindex="-1" hidden></div>
+</form>
+<section id="pfc-result" class="result" aria-live="polite" tabindex="-1" hidden></section>
+</div>
+
+<section id="questions">
+<h2>几个要多说几句的问题</h2>
+<ul class="qa">
+<li><a href="bus-tour-nonresident-fee.html">跟团去美国国家公园，还要交 100 美元非居民费吗</a></li>
+<li><a href="annual-pass-two-parks.html">外国游客去两个国家公园：买 250 美元年票，还是到门口付</a></li>
+<li><a href="us-resident-pass-foreign-passengers.html">美国朋友有 80 美元的年票，同车的外国人还要交 100 美元吗</a></li>
+<li><a href="free-entrance-days-foreign-visitors.html">2027 年的免费日，外国游客免不免</a></li>
+<li><a href="proof-of-us-residency.html">哪些证件能证明是美国居民</a></li>
+</ul>
+</section>
+<section>
+<h2>计算器用的数</h2>
+<ul class="note-list">
+<li><strong>100 美元</strong>：16 岁以上的非美国居民，每人每个园，在门票之外另交。一共 11 个园。<span class="cite">出处：<a href="https://www.nps.gov/aboutus/nonresident-fees.htm" rel="noopener">国家公园管理局：非居民费问答</a> （页面写 2026 年 12 月 8 日更新；2026 年 12 月 23 日核对）</span></li>
+<li><strong>35 美元</strong>一辆私家车，<strong>30 美元</strong>一张摩托票，<strong>20 美元</strong>一个人（步行或骑自行车），11 个园都是这个价。冰川的冬季价和落基山的 1 天票便宜一些。<a href="fee-table.html">看 11 个园的收费表</a>。</li>
+<li><strong>250 美元</strong>：非居民年票，管一辆私家车，或两辆摩托，或持票人加 3 个成年人。<span class="cite">出处：<a href="https://www.nps.gov/aboutus/nonresident-fees.htm" rel="noopener">国家公园管理局：非居民费问答</a> （页面写 2026 年 12 月 8 日更新；2026 年 12 月 23 日核对）</span></li>
+<li><strong>不收钱</strong>：15 岁以下的孩子。<span class="cite">出处：<a href="https://www.nps.gov/aboutus/commercial-tours-and-nonresident-fees.htm" rel="noopener">国家公园管理局：商业团与非居民费问答</a> （页面写 2026 年 12 月 8 日更新；2026 年 12 月 23 日核对）</span></li>
+<li>官方的页说法不一致的地方，计算器按要多付钱的那种说法算，另一种说法写在旁边。<a href="about.html#disagree">说法不一致的是哪几处</a>。</li>
+</ul>
+<p>计算在你的浏览器里完成，填的数不会发到任何地方。没有 cookie，没有广告，不用注册。<a href="about.html">关于本站、出处和局限</a>。</p>
+</section>
+</div></main>
+<footer class="site-foot"><div class="wrap">
+<p>价格在 2026 年 12 月 23 日对照官方页核对过。每个数字都带出处。</p>
+<p>Park Gate Math 是一个独立的项目，和美国国家公园管理局、内政部、Recreation.gov、美国地质调查局商店都没有关系。</p>
+<p><a href="about.html">关于本站、出处和隐私</a> · <a href="fee-table.html">收费表</a> · <a href="../index.html" lang="en" hreflang="en">English</a></p>
+</div></footer>
+<script src="../config.js"></script>
+<script src="../assets/count.js"></script>
+<script src="../data/fees.js"></script>
+<script src="../assets/strings.js"></script>
+<script src="../assets/calc.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
